@@ -1,0 +1,48 @@
+name: Deploy to GitHub Pages
+
+# Builds the static export (GITHUB_PAGES=true, see next.config.ts) and publishes ./out
+# to the gh-pages branch, which GitHub Pages serves.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run lint
+
+      - name: Build static export
+        run: npm run build
+        env:
+          GITHUB_PAGES: "true"
+          PAGES_BASE_PATH: /${{ github.event.repository.name }}
+          # Optional: set a repository variable ENQUIRY_ENDPOINT (Settings → Secrets and variables →
+          # Actions → Variables) to a CORS-enabled JSON endpoint so the callback form can deliver requests.
+          NEXT_PUBLIC_ENQUIRY_ENDPOINT: ${{ vars.ENQUIRY_ENDPOINT }}
+
+      # Pages runs Jekyll by default, which drops folders starting with "_" (Next.js uses _next/).
+      - run: touch out/.nojekyll
+
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
+          publish_branch: gh-pages
+          force_orphan: true

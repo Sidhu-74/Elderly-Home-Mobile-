@@ -1,0 +1,279 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Elderly Wellness design tokens — from "Elderly — Design System"
+   (design foundations). Palette values are used exactly as specified;
+   the type roles keep the design system's faces, weights and
+   line-height ratios, with heading sizes scaled for mobile (see README).
+------------------------------------------------------------------- */
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif; /* secondary typeface */
+  --font-display: var(--font-cormorant), ui-serif, Georgia, serif; /* primary typeface */
+
+  /* Primary colour family */
+  --color-brand-900: #083b4a;
+  --color-brand-800: #0c5063;
+  --color-brand-700: #11657d; /* primary brand · Action — 6.6:1 on white */
+  --color-brand-600: #328096; /* 4.5:1 on white — large text and graphics only */
+  --color-brand-500: #579bab; /* decorative only (3.2:1) */
+  --color-brand-300: #a0c8d1;
+  --color-brand-200: #c9e1e7;
+  --color-brand-100: #e7f3f6; /* Surface */
+
+  /* Secondary brand — 1.9:1 on white, so used on dark brand surfaces only */
+  --color-secondary: #5dc6e4;
+
+  /* Grayscale (replaces Tailwind's default grays) */
+  --color-gray-*: initial;
+  --color-gray-900: #111111;
+  --color-gray-800: #242424;
+  --color-gray-700: #404040;
+  --color-gray-600: #595959;
+  --color-gray-500: #737373;
+  --color-gray-400: #a3a3a3;
+  --color-gray-200: #d4d4d4;
+  --color-gray-0: #ffffff;
+
+  /* Semantic colour usage */
+  --color-page: #ffffff;
+  --color-surface: #e7f3f6;
+  --color-action: #11657d;
+  --color-ink: #111111; /* Primary text — 18.9:1 */
+  --color-muted: #595959; /* Secondary text — 7.0:1 */
+  --color-field: #737373; /* Border — 4.7:1 (form controls) */
+  --color-line: #d4d4d4; /* decorative dividers (gray/200) */
+
+  /* Not covered by the design system (its Alerts set is empty) */
+  --color-danger: #b42318; /* 6.6:1 on white */
+  --color-danger-soft: #fdecea;
+  --color-star: #c27400; /* rating glyphs — 3.6:1 non-text */
+
+  /* Type roles. Desktop spec → mobile size (390–440px), same ratios as before:
+     Display 48 → 40–43 · H1 40 → 34–36 · H2 32 → 30–31 · H3 28 → 24–25 · H4 24 → 21–22
+     H5/H6 and every Geist role are already phone-sized and stay as specified. */
+  --text-display: clamp(2.5rem, 1.25rem + 5.2vw, 2.875rem);
+  --text-display--line-height: 1.1667; /* 56/48 */
+  --text-h1: clamp(2.125rem, 1.25rem + 3.6vw, 2.5rem);
+  --text-h1--line-height: 1.2; /* 48/40 */
+  --text-h2: clamp(1.875rem, 1.25rem + 2.6vw, 2.125rem);
+  --text-h2--line-height: 1.25; /* 40/32 */
+  --text-h3: clamp(1.5rem, 1.1rem + 1.6vw, 1.625rem);
+  --text-h3--line-height: 1.2857; /* 36/28 */
+  --text-h4: clamp(1.3125rem, 0.9rem + 1.7vw, 1.5rem);
+  --text-h4--line-height: 1.3333; /* 32/24 */
+  --text-h5: 1.25rem;
+  --text-h5--line-height: 1.4; /* 28/20 */
+  --text-h6: 1.125rem;
+  --text-h6--line-height: 1.4444; /* 26/18 */
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5; /* 24/16 */
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.5714; /* 22/14 */
+  --text-label: 0.875rem;
+  --text-label--line-height: 1.4286; /* 20/14 */
+
+  --radius-card: 1.25rem;
+
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root {
+  /* page gutter: 20px up to 414px, 24px from 415px */
+  --gutter: 1.25rem;
+  --header-h: 4rem;
+  --ring: var(--color-brand-700);
+  color-scheme: light;
+}
+@media (min-width: 415px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+}
+
+@layer base {
+html {
+  scroll-padding-top: calc(var(--header-h) + 0.5rem);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-lg);
+  line-height: var(--text-body-lg--line-height);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Lock page scroll while the navigation dialog is open */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* Visible, consistent focus indicator; sections on dark surfaces set --ring */
+:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+  border-radius: 0.375rem;
+}
+.on-dark {
+  --ring: #ffffff;
+}
+}
+
+/* ------------------------------------------------------------------
+   Utilities
+------------------------------------------------------------------- */
+@utility container-x {
+  width: 100%;
+  max-width: 40rem;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Design-system text styles: one utility per role (face + size + weight + line height).
+   Colour is applied separately with the semantic colour utilities. */
+@utility type-display {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  line-height: var(--text-display--line-height);
+  font-weight: 400;
+}
+@utility type-h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  line-height: var(--text-h1--line-height);
+  font-weight: 400;
+}
+@utility type-h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  font-weight: 400;
+}
+@utility type-h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  line-height: var(--text-h3--line-height);
+  font-weight: 400;
+}
+@utility type-h4 {
+  font-family: var(--font-display);
+  font-size: var(--text-h4);
+  line-height: var(--text-h4--line-height);
+  font-weight: 700;
+}
+@utility type-h5 {
+  font-family: var(--font-display);
+  font-size: var(--text-h5);
+  line-height: var(--text-h5--line-height);
+  font-weight: 700;
+}
+@utility type-h6 {
+  font-family: var(--font-display);
+  font-size: var(--text-h6);
+  line-height: var(--text-h6--line-height);
+  font-weight: 700;
+}
+@utility type-body-lg {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-lg);
+  line-height: var(--text-body-lg--line-height);
+  font-weight: 400;
+}
+@utility type-body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+  font-weight: 400;
+}
+@utility type-label {
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  font-weight: 700;
+}
+@utility type-button {
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  font-weight: 700;
+}
+@utility type-caption {
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  font-weight: 400;
+}
+
+/* Native scroll-snap carousel track; bleeds to the screen edge so the next card peeks */
+@utility snap-track {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  padding-inline: var(--gutter);
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility text-balance-safe {
+  text-wrap: balance;
+}
+
+/* ------------------------------------------------------------------
+   Navigation drawer (native <dialog>: focus trap, Esc, inert page)
+------------------------------------------------------------------- */
+.nav-drawer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  color: var(--color-ink);
+  translate: 100% 0;
+  transition:
+    translate 0.38s var(--ease-out-soft),
+    overlay 0.38s allow-discrete,
+    display 0.38s allow-discrete;
+}
+.nav-drawer[open] {
+  translate: 0 0;
+}
+@starting-style {
+  .nav-drawer[open] {
+    translate: 100% 0;
+  }
+}
+.nav-drawer::backdrop {
+  background: rgb(8 59 74 / 0);
+}
+
+/* ------------------------------------------------------------------
+   Motion preferences
+------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

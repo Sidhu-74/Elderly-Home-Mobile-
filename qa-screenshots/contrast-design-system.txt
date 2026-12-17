@@ -1,0 +1,97 @@
+OK  p5= 4.77 need=4.5 14px  main                   Why Elderly Wellness
+OK  p5= 5.28 need=4.5 14px  main                   Care · Comfort · Connection
+OK  p5= 5.72 need=4.5 20px  main                   Compassionate elderly care and recovery 
+OK  p5= 5.83 need=4.5 14px  main                   Trusted care · Chennai
+OK  p5= 5.83 need=4.5 14px  main                   Our Services
+OK  p5= 5.83 need=4.5 14px  main                   Family Stories
+OK  p5= 5.83 need=4.5 14px  main                   The Elderly Wellness app
+OK  p5= 5.83 need=4.5 14px  main                   Contact Us
+OK  p5= 6.15 need=4.5 14px  footer                 Company
+OK  p5= 6.15 need=4.5 14px  footer                 Follow us
+OK  p5= 6.19 need=4.5 16px  main                   Keep your loved one's care within reach,
+OK  p5= 6.19 need=4.5 16px  main                   Tell us a little about your needs. Our C
+OK  p5= 6.57 need=4.5 14px  main                   *
+OK  p5= 6.60 need=4.5 15px  main                   Start Your Journey
+OK  p5= 6.60 need=4.5 14px  main                   Who We Are
+OK  p5= 6.60 need=4.5 14px  main                   24/7 customer support, wherever life tak
+OK  p5= 6.60 need=4.5 14px  main                   How it starts
+OK  p5= 6.60 need=4.5 14px  main                   Request a Callback
+OK  p5= 6.60 need=4.5 14px  main                   Latest Update
+OK  p5= 6.60 need=4.5 14px  main                   View All Blogs
+OK  p5= 6.60 need=4.5 14px  main                   Request a Callback
+OK  p5= 6.60 need=4.5 14px  main                   Chat on WhatsApp
+OK  p5= 6.60 need=4.5 14px  main                   +91 81226 66490
+OK  p5= 6.72 need=4.5 14px  footer                 (
+OK  p5= 6.72 need=4.5 14px  footer                 PDF
+OK  p5= 6.72 need=4.5 14px  footer                 )
+OK  p5= 4.50 need=3.0 24px  main                   With the right care, every day can feel 
+OK  p5= 6.88 need=4.5 16px  main                   We put your loved one's dignity, comfort
+OK  p5= 7.00 need=4.5 16px  main                   From your first conversation to everyday
+OK  p5= 7.00 need=4.5 16px  main                   Speak with our care team and share the p
+OK  p5= 7.00 need=4.5 16px  main                   We assess each patient's needs and recom
+OK  p5= 7.00 need=4.5 16px  main                   We match your family with the right care
+OK  p5= 7.00 need=4.5 16px  main                   We match your loved ones with the right 
+OK  p5= 7.00 need=4.5 14px  main                   NRI family, USA
+OK  p5= 7.00 need=4.5 14px  main                   Patient Editorial
+OK  p5= 7.00 need=4.5 14px  main                   25 Apr 2026
+OK  p5= 7.00 need=4.5 14px  main                   8 min read
+OK  p5= 7.00 need=4.5 14px  main                   A few details are enough. We'll reply wi
+OK  p5= 7.00 need=4.5 14px  main                   Fields marked
+OK  p5= 7.00 need=4.5 14px  main                   are required.
+OK  p5= 7.00 need=4.5 14px  main                   Indian mobile number — we'll call you on
+OK  p5= 7.00 need=4.5 14px  main                   (optional)
+OK  p5= 7.00 need=4.5 14px  main                   (optional)
+OK  p5= 7.00 need=4.5 16px  main                   (optional)
+OK  p5= 7.00 need=4.5 14px  main                   Or choose how to reach us
+OK  p5= 7.87 need=4.5 14px  main                   Professional care and support after surg
+OK  p5= 8.00 need=4.5 16px  main                   A specialist beside every family, from f
+OK  p5= 8.32 need=4.5 14px  footer                 © Copyright 2026. All rights reserved.
+OK  p5= 8.32 need=4.5 14px  footer                 Developed by Tectra Technologies
+OK  p5= 9.20 need=4.5 14px  footer                 Optimize your health with guidance that 
+OK  p5= 9.41 need=4.5 16px  main                   Elderly Wellness connects Chennai famili
+OK  p5= 6.60 need=3.0 24px  main                   Every person deserves to feel cared for,
+OK  p5=10.14 need=4.5 14px  footer                 Careers
+OK  p5=10.14 need=4.5 14px  footer                 Contact Us
+OK  p5=10.14 need=4.5 14px  footer                 Blogs
+OK  p5=10.14 need=4.5 14px  footer                 Services
+OK  p5=10.14 need=4.5 14px  footer                 Company Brochure
+OK  p5=10.14 need=4.5 14px  footer                 Instagram
+OK  p5=10.14 need=4.5 14px  footer                 Facebook
+OK  p5=10.14 need=4.5 14px  footer                 LinkedIn
+OK  p5= 7.69 need=3.0 21px  main                   Post-Operative & Discharge Care at Home
+OK  p5=12.11 need=4.5 22px  footer                 Elderly Wellness
+OK  p5= 8.15 need=3.0 30px  main                   Care you can count on.
+OK  p5= 9.09 need=3.0 21px  main                   Supportive
+OK  p5= 9.09 need=3.0 21px  main                   Engaging
+OK  p5= 9.32 need=3.0 24px  main                   Care is Personal
+OK  p5=16.68 need=4.5 14px  main                   Families who trust us to care for the pe
+OK  p5=16.68 need=4.5 16px  main                   Explore care services
+OK  p5=16.68 need=4.5 16px  main                   View professional details
+OK  p5=16.68 need=4.5 16px  main                   Track your bookings
+OK  p5=12.11 need=3.0 30px  footer                 Better Together.
+OK  p5=18.88 need=4.5 14px  main                   Explore service
+OK  p5=18.88 need=4.5 14px  main                   Home Care
+OK  p5=18.88 need=4.5 14px  main                   Rajesh K.
+OK  p5=18.88 need=4.5 14px  main                   Name
+OK  p5=18.88 need=4.5 14px  main                   Phone number
+OK  p5=18.88 need=4.5 14px  main                   Email
+OK  p5=18.88 need=4.5 14px  main                   Best time to call
+OK  p5=18.88 need=4.5 16px  main                   I agree to be contacted regarding senior
+OK  p5=18.88 need=4.5 16px  main                   Send me newsletters, health tips, and sp
+OK  p5=16.68 need=3.0 24px  main                   A better way to care for your loved ones
+OK  p5=16.68 need=3.0 40px  main                   500+
+OK  p5=16.68 need=3.0 30px  main                   Care for every stage of life.
+OK  p5=16.68 need=3.0 24px  main                   Experiences from families who have trust
+OK  p5=16.68 need=3.0 30px  main                   Closer, even from afar.
+OK  p5=16.68 need=3.0 30px  main                   Better Care Begins Here.
+OK  p5=18.88 need=3.0 30px  main                   Growing older should feel like home.
+OK  p5=18.88 need=3.0 24px  main                   — bringing comfort, dignity and peace of
+OK  p5=18.88 need=3.0 30px  main                   Care made simple.
+OK  p5=18.88 need=3.0 21px  main                   Tell Us About Your Care Needs
+OK  p5=18.88 need=3.0 21px  main                   Care Assessment & Plan
+OK  p5=18.88 need=3.0 21px  main                   Right Professional, Right Care
+OK  p5=18.88 need=3.0 21px  main                   Ongoing Care & Family Support
+OK  p5=18.88 need=3.0 24px  main                   Living in the US, I was worried about my
+OK  p5=18.88 need=3.0 30px  main                   Our latest blog post.
+OK  p5=18.88 need=3.0 20px  main                   Caring for Parents from Abroad: An NRI F
+OK  p5=18.88 need=3.0 24px  main                   Request a free call
