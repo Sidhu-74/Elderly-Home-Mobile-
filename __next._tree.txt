@@ -1,0 +1,6 @@
+:HL["/Elderly-Home-Mobile-/_next/static/chunks/270ehk5rtb2nv.css","style"]
+:HL["/Elderly-Home-Mobile-/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Elderly-Home-Mobile-/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Elderly-Home-Mobile-/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"seyzO-ARhc7HLvNen6bGf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
