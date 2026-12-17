@@ -35,7 +35,7 @@ export const MobileNavigation = forwardRef<HTMLDialogElement, Props>(function Mo
     <dialog ref={ref} id="site-navigation" aria-label="Site menu" className="nav-drawer">
       <div className="flex min-h-full flex-col pb-[max(1.5rem,env(safe-area-inset-bottom))]">
         <div className="container-x flex h-16 shrink-0 items-center justify-between">
-          <Logo className="text-ink" markClassName="size-7" />
+          <Logo className="text-brand-700" markClassName="size-7" />
           <button
             type="button"
             onClick={onRequestClose}

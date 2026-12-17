@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
 
 import type { Service } from "@/content/site";
 
@@ -36,11 +35,10 @@ export function ServiceCard({ service, index, total }: ServiceCardProps) {
           href={service.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-4 inline-flex min-h-12 items-center gap-1.5 rounded-xl bg-white px-4 type-button text-ink transition-colors hover:bg-brand-100"
+          className="mt-4 inline-flex min-h-12 items-center rounded-xl bg-white px-4 type-button text-ink transition-colors hover:bg-brand-100"
         >
           Explore service
           <span className="sr-only">: {service.title} (opens in a new tab)</span>
-          <ArrowUpRight className="size-4" aria-hidden="true" />
         </a>
       </div>
     </article>

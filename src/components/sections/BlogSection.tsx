@@ -1,5 +1,3 @@
-import { ArrowUpRight } from "lucide-react";
-
 import { BlogCard } from "@/components/ui/BlogCard";
 import { ButtonLink } from "@/components/ui/Button";
 import { Carousel } from "@/components/ui/Carousel";
@@ -23,7 +21,6 @@ export function BlogSection() {
       <div className="container-x mt-8">
         <ButtonLink href={blogIndexHref} external variant="secondary" className="w-full">
           View All Blogs
-          <ArrowUpRight className="size-4" aria-hidden="true" />
         </ButtonLink>
       </div>
     </section>

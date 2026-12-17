@@ -54,7 +54,7 @@ export function MobileHeader() {
       >
         <a href="#top" aria-label="Elderly Wellness — back to top" className="-ml-1 inline-flex min-h-11 items-center rounded-lg px-1">
           <Logo
-            className="gap-[12.5px]!"
+            className={`gap-[12.5px]! transition-colors duration-300 ${solid ? "text-brand-700" : ""}`}
             markClassName="h-[30.13px] w-[30.31px]"
             wordmarkClassName="text-[1.25rem]! leading-6! tracking-[-0.4px]! whitespace-nowrap max-[339px]:sr-only"
           />
